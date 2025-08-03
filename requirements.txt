@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+playwright
+sqlmodel
+alembic
+pydantic
+httpx
+python-dotenv
+celery
+redis
+beautifulsoup4
+scikit-learn
+pandas
